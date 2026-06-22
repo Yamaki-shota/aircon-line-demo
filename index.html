@@ -51,7 +51,7 @@
   }
 
   /* hero */
-  .hero{padding:88px 0 64px;}
+  .hero{padding:88px 0 30px;}
   .eyebrow{
     display:inline-flex;align-items:center;gap:9px;
     font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--teal-deep);
@@ -76,6 +76,7 @@
 
   /* shared section */
   section{padding:30px 0;}
+  .hero + section{padding-top:0;}
   .sec-head{margin-bottom:30px;}
   .sec-head .tag{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--teal);}
   .sec-head h2{font-size:clamp(22px,3.4vw,30px);font-weight:900;margin-top:8px;}
@@ -202,6 +203,7 @@
   .closing{text-align:center;padding:56px 0 24px;}
   .closing p{font-size:clamp(18px,2.8vw,24px);font-weight:700;max-width:24em;margin:0 auto;}
   .closing .small{font-size:14px;color:var(--ink-soft);font-weight:500;margin-top:16px;}
+  .closing .small strong{color:var(--teal-deep);font-weight:700;}
 
   footer{padding:32px 0 56px;text-align:center;color:var(--ink-soft);font-size:13px;}
   footer .sig{font-weight:700;color:var(--ink);}
@@ -222,7 +224,7 @@
     .cards{grid-template-columns:1fr;}
   }
   @media(max-width:480px){
-    .hero{padding:60px 0 44px;}
+    .hero{padding:60px 0 26px;}
     .empathy{padding:30px 22px;}
     .flow{padding:30px 22px;}
   }
@@ -238,32 +240,6 @@
     <div class="sub reveal d3">掲載サイトはそのまま。2回目以降の予約だけ、自社LINEへ。</div>
   </div>
 </header>
-
-<section>
-  <div class="wrap">
-    <div class="empathy reveal d1">
-      <div class="sec-head">
-        <span class="tag">一度のご縁を、次につなげる</span>
-        <h2 class="display">一度きりで、終わっていませんか？</h2>
-      </div>
-      <div class="pain-list">
-        <div class="pain-item">
-          <div class="mark">01</div>
-          <p>来てくれたお客様に、夏前の点検やキャンペーンをこちらからお知らせできない</p>
-        </div>
-        <div class="pain-item">
-          <div class="mark">02</div>
-          <p>次の予約は、お客様が思い出してくれるのを待つしかない</p>
-        </div>
-        <div class="pain-item">
-          <div class="mark">03</div>
-          <p>2回目以降も掲載サイト経由だと、リピーターにも毎回手数料がかかる</p>
-        </div>
-      </div>
-      <p class="answer">LINEがあれば、「待ち」から「こちらから届ける」へ。リピートのご予約も手数料をかけずに受けられます。</p>
-    </div>
-  </div>
-</section>
 
 <section>
   <div class="wrap">
@@ -306,6 +282,32 @@
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="empathy reveal d1">
+      <div class="sec-head">
+        <span class="tag">一度のご縁を、次につなげる</span>
+        <h2 class="display">一度きりで、終わっていませんか？</h2>
+      </div>
+      <div class="pain-list">
+        <div class="pain-item">
+          <div class="mark">01</div>
+          <p>来てくれたお客様に、夏前の点検やキャンペーンをこちらからお知らせできない</p>
+        </div>
+        <div class="pain-item">
+          <div class="mark">02</div>
+          <p>次の予約は、お客様が思い出してくれるのを待つしかない</p>
+        </div>
+        <div class="pain-item">
+          <div class="mark">03</div>
+          <p>2回目以降も掲載サイト経由だと、リピーターにも毎回手数料がかかる</p>
+        </div>
+      </div>
+      <p class="answer">LINEがあれば、「待ち」から「こちらから届ける」へ。リピートのご予約も手数料をかけずに受けられます。</p>
     </div>
   </div>
 </section>
@@ -373,7 +375,7 @@
 <section class="closing">
   <div class="wrap reveal d1">
     <p class="display">今ある信頼を、次の一回につなげる。<br>その仕組みを、御社のLINEで。</p>
-    <p class="small">まずは2分、上のイメージに触れていただくところから。</p>
+    <p class="small">現在、導入事例づくりのため、<strong>10社限定でモニター価格</strong>にてご案内しています。<br>まずはお気軽にご相談ください。</p>
   </div>
 </section>
 
